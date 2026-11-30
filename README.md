@@ -27,3 +27,9 @@ TouchDesigner용 컬러 피커 .tox입니다. HSB, RGB, HEX와 불투명도를 �
 macOS의 TouchDesigner 2025.33230에서 저장본을 다시 불러와 수치 조절과 RGBA 출력을 확인했습니다. Constant TOP·MAT의 색상 전달은 드롭 콜백에서 검증했습니다. 실제 마우스 드롭에서 색이 예상대로 적용되지 않으면 r, g, b CHOP 출력으로 선택한 값을 확인할 수 있습니다.
 
 [TouchDesigner 파일 형식과 불러오기 안내](https://derivative.ca/UserGuide/File_Types)
+
+## 개발 도구
+
+개발 과정에서 OpenAI Codex의 **6.2 Sol** 모델과 Derivative의 공식 TouchDesigner MCP 서버 **TDMCP**를 사용했습니다.
+
+[TDMCP 공식 문서](https://derivative.ca/UserGuide/MCP)
