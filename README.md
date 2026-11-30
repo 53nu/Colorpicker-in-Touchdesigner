@@ -33,3 +33,11 @@ macOS의 TouchDesigner 2025.33230에서 저장본을 다시 불러와 수치 조
 개발 과정에서 OpenAI Codex의 **6.2 Sol** 모델과 Derivative의 공식 TouchDesigner MCP 서버 **TDMCP**를 사용했습니다.
 
 [TDMCP 공식 문서](https://derivative.ca/UserGuide/MCP)
+
+## 라이선스
+
+`ColorPicker.tox`는 개인·상업 프로젝트에서 무료로 사용하고 작업에 맞게 수정할 수 있습니다. ColorPicker로 만든 영상·이미지 등의 결과물도 공개하거나 판매할 수 있습니다.
+
+원본 또는 수정된 `ColorPicker.tox`를 재배포·재업로드·판매하려면 제작자(53nu)의 사전 허락이 필요합니다. 다른 사람에게 소개할 때는 [공식 GitHub 릴리스 페이지](https://github.com/53nu/Colorpicker-in-Touchdesigner/releases) 링크를 공유해 주세요.
+
+TouchDesigner 자체에는 Derivative의 이용 조건이 별도로 적용됩니다. [TouchDesigner 라이선스 안내](https://derivative.ca/UserGuide/Licensing)
